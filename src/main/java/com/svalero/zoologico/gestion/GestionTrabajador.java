@@ -2,7 +2,6 @@ package com.svalero.zoologico.gestion;
 
 import com.svalero.zoologico.model.Trabajador;
 
-
 import java.util.ArrayList;
 
 import static com.svalero.zoologico.util.FicheroUtils.cargarTrabajadores;
@@ -38,7 +37,7 @@ public class GestionTrabajador {
         if (trabajador.getSalario() <= 0 || trabajador.getExperiencia() < 0) {
             return false;
         }
-        if (buscarTrabajador(trabajador.getDni()) != null) {
+        if (buscarTrabajador(trabajador.getDni().toLowerCase().trim()) != null){
             return false;
         }
 
